@@ -54,7 +54,7 @@ Every build's SHA-256 is published at [pindrift.app/download/SHA256SUMS.txt](htt
 ## Support
 
 - **Discord:** [discord.gg/YSdBBpDhkU](https://discord.gg/YSdBBpDhkU)
-- **Email:** support@pindrift.app
+- **Email:** contact@pindrift.app
 
 ## About this repository
 
@@ -64,4 +64,4 @@ PinDrift is closed-source. This repository is the public home for the desktop ap
 
 PinDrift changes supported simulated GPS location output. Application behaviour can vary by app version, iOS version, device, network conditions and other signals an application uses.
 
-Drift Software LLC
+PinDrift
