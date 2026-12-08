@@ -1,9 +1,6 @@
 <p align="center">
   <a href="https://pindrift.app/?utm_source=github&amp;utm_medium=readme&amp;utm_content=hero">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-      <img src="assets/hero-light.svg" width="100%" alt="PinDrift, the iPhone location spoofer. Change your iPhone's location with no jailbreak. Try it free at pindrift.app">
-    </picture>
+    <img src="assets/site-hero.jpg" width="100%" alt="PinDrift: change where your iPhone says you are. Install on iPhone at pindrift.app">
   </a>
 </p>
 
