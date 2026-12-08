@@ -22,8 +22,8 @@ PinDrift ([pindrift.app](https://pindrift.app/?utm_source=github&utm_medium=read
 <p align="center">
   <a href="https://pindrift.app/?utm_source=github&amp;utm_medium=readme&amp;utm_content=screens#features">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/phones-dark.svg">
-      <img src="assets/phones-light.svg" width="100%" alt="The PinDrift iPhone app: the map, and a route planned by car, plane or train">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/phones-dark.webp">
+      <img src="assets/phones-light.webp" width="100%" alt="The PinDrift iPhone app: plan a route, teleport anywhere, Anti-Speed">
     </picture>
   </a>
 </p>
