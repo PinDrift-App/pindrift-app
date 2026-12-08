@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://pindrift.app/?utm_source=github&amp;utm_medium=readme&amp;utm_content=hero">
-    <img src="assets/site-hero.jpg" width="100%" alt="PinDrift: change where your iPhone says you are. Install on iPhone at pindrift.app">
+    <img src="assets/share-card.jpg" width="100%" alt="PinDrift, the #1 iPhone location changer. Get it at pindrift.app">
   </a>
 </p>
 
