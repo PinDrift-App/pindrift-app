@@ -23,7 +23,7 @@ PinDrift ([pindrift.app](https://pindrift.app/?utm_source=github&utm_medium=read
   <a href="https://pindrift.app/?utm_source=github&amp;utm_medium=readme&amp;utm_content=screens#features">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/phones-dark.webp">
-      <img src="assets/phones-light.webp" width="100%" alt="The PinDrift iPhone app: plan a route, teleport anywhere, Anti-Speed">
+      <img src="assets/phones-light.webp" width="100%" alt="The PinDrift iPhone app: plan a route, teleport anywhere, Anti-Speed™">
     </picture>
   </a>
 </p>
@@ -33,7 +33,7 @@ PinDrift ([pindrift.app](https://pindrift.app/?utm_source=github&utm_medium=read
 - **Teleport:** hold one fixed point on the map
 - **Routes:** walk, cycle or drive a path at a real speed. On iPhone, a route can also fly or take the train.
 - **Wander:** walk about inside an area you draw
-- **Anti-Speed:** keeps the speed apps work out from your location under a limit you set
+- **Anti-Speed™**, introduced June 2026: keeps the speed your iPhone reports at or under a limit you set
 
 ## Ways to run it
 
